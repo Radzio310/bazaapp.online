@@ -57,7 +57,7 @@
   }
   function geoTop(el) { return rectOf(el).top + window.scrollY; }
   var V = "20261002g";
-  var API = "https://zprp-backend-production.up.railway.app/public/baza-stats";
+  var API = "https://api.bazapodreka.app/public/baza-stats";
   // Klucz strony produktu dla serwera BAZA (jawny z natury: otwiera tylko publiczne sumy).
   var BAZA_KEY = "XrQtTEfGi6XkfbG15iiV4YAx6Gyc8AY6zb7m2EHo";
   var vib = function (ms) { try { navigator.vibrate && navigator.vibrate(ms); } catch (e) { /* brak wibracji */ } };
